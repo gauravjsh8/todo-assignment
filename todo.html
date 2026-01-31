@@ -5,6 +5,44 @@
     <title>Todo List</title>
     <link rel="stylesheet" href="todo.css" />
   </head>
+
+  <body>
+    <div class="container">
+      <!-- Left section -->
+      <div class="left">
+        <h2>ToDo List</h2>
+
+        <input type="text" id="todoInput" placeholder="Enter new task" />
+
+        <input
+          type="number"
+          id="priorityInput"
+          placeholder="Priority (1-5)"
+          min="1"
+          max="5"
+        />
+
+        <button id="addBtn">Add new item</button>
+      </div>
+
+      <!-- Right section -->
+      <div class="right">
+        <h2>Todo Items</h2>
+        <ul id="todoList"></ul>
+      </div>
+    </div>
+
+    <script src="todo.js"></script>
+  </body>
+</html>
+
+<!-- <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
   <body>
     <div class="container">
       <div class="left">
@@ -21,4 +59,4 @@
 
     <script src="todo.js"></script>
   </body>
-</html>
+</html> -->
